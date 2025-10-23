@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      #owl{
+        
+        height: 500px;
+        width: 500px;
+        background-color: lightblue;
+        margin: auto;
+        box-shadow: 15px 10px 20px;
+
+      }
+      button{
+        height: 50px;
+        width: 100px;
+        font-size: 20px;
+        margin: 30px;
+
+      }
+      #red{
+            height: 70px;
+            width: 70px;
+            border-radius: 50%;
+            margin: auto;
+            margin-top: 20px;
+            border: 1px solid black;
+
+        }
+        #yellow{
+     border: 1px solid black;
+            height: 70px;
+            width: 70px;
+            border-radius: 50%;
+            margin: auto;
+            margin-top: 15px;
+
+        }
+        #green{
+           
+            height: 70px;
+            width: 70px;
+            border-radius: 50%;
+            margin: auto;
+            margin-top: 15px;
+             border: 1px solid black;
+      }
+        h1{
+            color: rgb(42, 61, 165);
+            font-size: 50px;
+            text-align: center;
+
+        }
+        #colours{
+          border: 1px solid black;
+            height: 300px;
+            width: 120px;
+            margin: auto;
+            border-radius: 50px;
+            margin-top: -420px;
+           position: relative;
+           left: 80px;
+           background-color: black;
+           
+           
+
+        }
+        #SA{
+            background-color: red;
+            color: white;
+        }
+         #SA2{
+            background-color: orange;
+            color: white;
+        }
+         #SA3{
+            background-color: green;
+            color: white;
+        }
+        #red{
+          background-color:red;
+        }
+        #yellow{
+          background-color: gray;
+        }
+        #green{
+          background-color:gray;
+        }
+    </style>
+</head>
+<body>
+    
+        <DIV id="owl">
+        <h1>TRAFFIC LIGHS</h1>
+        <Button  ID="SA" onclick="one()">STOP</Button><br>
+        <Button ID="SA2" onclick="two()">READY </Button><br>
+        <Button  ID="SA3" onclick="three()">GO</Button><br>
+        </DIV>
+
+    <div id="colours">
+      <div id="red"></div>
+      <div id="yellow"></div>
+      <div id="green"></div>
+    </div>
+
+<script>
+    function one(){
+        document.getElementById("red").style.backgroundColor="red";
+        document.getElementById("yellow").style.backgroundColor="GRAY";
+        document.getElementById("green").style.backgroundColor="GRAY";
+
+         document.getElementById("red").style.transform="scale(1.2)";
+        document.getElementById("yellow").style.transform="scale(1)";
+        document.getElementById("green").style.transform="scale(1)";
+
+    }
+
+     function two(){
+        document.getElementById("red").style.backgroundColor="gray";
+        document.getElementById("yellow").style.backgroundColor="orange";
+        document.getElementById("green").style.backgroundColor="GRAY";
+
+         document.getElementById("red").style.transform="scale(1)";
+        document.getElementById("yellow").style.transform="scale(1.2)";
+        document.getElementById("green").style.transform="scale(1)";
+
+    }
+
+     function three(){
+        document.getElementById("red").style.backgroundColor="gray";
+        document.getElementById("yellow").style.backgroundColor="GRAY";
+        document.getElementById("green").style.backgroundColor="green";
+
+          document.getElementById("red").style.transform="scale(1)";
+        document.getElementById("yellow").style.transform="scale(1)";
+        document.getElementById("green").style.transform="scale(1.2)";
+
+
+    }
+</script>
+
+</body>
+</html>
